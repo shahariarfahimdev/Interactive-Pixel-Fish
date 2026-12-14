@@ -1,20 +1,7 @@
 # Interactive Pixel Fish
 
-A Flutter pixel-art experiment by Shahariar Fahim. Customize the fish body in red, blue, green or purple, and apply the selected color to its eye.
+Flutter and Dart UI experiment by Shahariar Fahim. Select a body color, then use Set eye color to apply that color to the eye independently.
 
-![Pixel fish preview](screenshots/fish.svg)
+Run `flutter pub get` then `flutter run -d chrome`. Build with `flutter build web`.
 
-## Run locally
-
-```powershell
-flutter pub get
-flutter run -d chrome
-```
-
-## Technology
-Dart, Flutter, Material UI, stateful widgets and responsive scaling.
-
-## Browser demo
-[Launch interactive fish](https://shahariarfahimdev.github.io/Interactive-Pixel-Fish/) (available after Pages deployment).
-
-The preview is a source-derived illustration, not an emulator screenshot.
+Original pixel geometry retained; scrolling and responsive controls added. Build not verified.
